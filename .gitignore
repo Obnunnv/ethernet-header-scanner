@@ -1,0 +1,5 @@
+ethscan
+*.o
+*.pcap
+*.pcapng
+__pycache__/
